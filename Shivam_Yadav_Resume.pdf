@@ -1,0 +1,88 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5971 >>
+stream
+BT /F2 18 Tf 0.050 0.090 0.180 rg 1 0 0 1 243.50 796.00 Tm (SHIVAM YADAV) Tj ET
+BT /F2 10.5 Tf 0.050 0.580 0.530 rg 1 0 0 1 266.00 780.00 Tm (DATA ANALYST) Tj ET
+BT /F1 9 Tf 0.240 0.290 0.370 rg 1 0 0 1 160.25 766.00 Tm (Phone: +91 6307577079  |  Email: shivamyadav0123457@gmail.com) Tj ET
+BT /F1 8.8 Tf 0.240 0.290 0.370 rg 1 0 0 1 90.70 754.00 Tm (LinkedIn: linkedin.com/in/shivam-yadav-3b29ab387  |  GitHub: github.com/Shivamyadav0123/Python) Tj ET
+1.20 w 0.060 0.090 0.160 RG 46 746.00 m 549 746.00 l S
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 728.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 724.00 m 549 724.00 l S
+BT /F1 9.5 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 711.00 Tm (Detail-oriented and analytical Data Analyst with knowledge of Python, SQL, Microsoft Excel, Power BI, and) Tj ET
+BT /F1 9.5 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 698.50 Tm (data visualization. Skilled in data cleaning, data preprocessing, exploratory data analysis \(EDA\),) Tj ET
+BT /F1 9.5 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 686.00 Tm (statistical analysis, and dashboard development. Experienced in transforming raw datasets into meaningful) Tj ET
+BT /F1 9.5 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 673.50 Tm (insights to support data-driven business decisions. Strong problem-solving, analytical thinking, and) Tj ET
+BT /F1 9.5 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 661.00 Tm (communication skills.) Tj ET
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 640.50 Tm (TECHNICAL SKILLS) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 636.50 m 549 636.50 l S
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 623.50 Tm (Programming: Python) Tj ET
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 611.30 Tm (Data Analysis: Pandas, NumPy) Tj ET
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 599.10 Tm (Database: SQL, MySQL) Tj ET
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 586.90 Tm (Data Visualization: Power BI, Matplotlib, Seaborn) Tj ET
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 574.70 Tm (Spreadsheet: Microsoft Excel \(Pivot Tables, VLOOKUP, XLOOKUP, Charts, Conditional Formatting\)) Tj ET
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 562.50 Tm (Statistics: Descriptive Statistics, Probability, Correlation, Hypothesis Testing) Tj ET
+BT /F1 9.4 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 550.30 Tm (Tools: VS Code, Git, GitHub) Tj ET
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 530.10 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 526.10 m 549 526.10 l S
+BT /F2 9.8 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 513.10 Tm (Data Analyst | Codingclave Development LLP, Lucknow) Tj ET
+BT /F2 9.2 Tf 0.240 0.290 0.370 rg 1 0 0 1 439.00 513.10 Tm (20 June 2026 - Present) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 500.10 Tm (- Collected, cleaned, and transformed datasets to improve data quality.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 488.10 Tm (- Used SQL queries to extract, filter, join, and analyze business data.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 476.10 Tm (- Performed exploratory data analysis using Python, Pandas, and NumPy.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 464.10 Tm (- Developed interactive dashboards and reports using Power BI.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 452.10 Tm (- Used Excel functions, Pivot Tables, and charts to generate business reports.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 440.10 Tm (- Identified trends, patterns, and insights to support data-driven business decisions.) Tj ET
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 420.10 Tm (PROJECTS) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 416.10 m 549 416.10 l S
+BT /F2 9.8 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 403.10 Tm (Sales Data Analysis Dashboard) Tj ET
+BT /F1 9.0 Tf 0.240 0.290 0.370 rg 1 0 0 1 444.00 403.10 Tm (Power BI, Excel, SQL) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 390.10 Tm (- Analyzed sales datasets to identify revenue trends and business performance.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 378.10 Tm (- Created interactive dashboards to track sales, profit, and product performance.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 366.10 Tm (- Used KPIs, charts, filters, and slicers to identify high-performing products and regional patterns.) Tj ET
+BT /F2 9.8 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 351.10 Tm (Exploratory Data Analysis \(EDA\)) Tj ET
+BT /F1 9.0 Tf 0.240 0.290 0.370 rg 1 0 0 1 359.00 351.10 Tm (Python, Pandas, NumPy, Matplotlib, Seaborn) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 338.10 Tm (- Cleaned and preprocessed raw datasets; handled missing values, duplicates, and inconsistent data.) Tj ET
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 326.10 Tm (- Performed exploratory data analysis to identify trends, relationships, and visual findings.) Tj ET
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 306.10 Tm (EDUCATION) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 302.10 m 549 302.10 l S
+BT /F2 9.6 Tf 0.080 0.110 0.160 rg 1 0 0 1 46.00 289.10 Tm (Bachelor of Computer Applications \(BCA\) | Babu Sundar Singh Degree College) Tj ET
+BT /F1 9.2 Tf 0.240 0.290 0.370 rg 1 0 0 1 424.00 289.10 Tm (Expected: 2027 | 70%) Tj ET
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 269.10 Tm (CERTIFICATIONS) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 265.10 m 549 265.10 l S
+BT /F1 9.3 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 252.10 Tm (- Data Analytics Certification - Codingclave Development LLP) Tj ET
+BT /F2 10.5 Tf 0.050 0.090 0.180 rg 1 0 0 1 46.00 232.10 Tm (ADDITIONAL INFORMATION) Tj ET
+0.80 w 0.050 0.580 0.530 RG 46 228.10 m 549 228.10 l S
+BT /F1 9.2 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 215.10 Tm (- Strong analytical and problem-solving skills; effective insight communication; interested in business) Tj ET
+BT /F1 9.2 Tf 0.080 0.110 0.160 rg 1 0 0 1 52.00 203.10 Tm (  intelligence and data-driven decision-making. Languages: English, Hindi.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6419
+%%EOF

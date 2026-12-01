@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Home | Shivam Yadav — Data Analyst Portfolio</title>
+  <meta
+    name="description"
+    content="Login Home Page for Shivam Yadav's Data Analyst Portfolio. Sign in or continue as guest to explore projects, skills, and experience."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="login-body">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Shivam Yadav Data Analyst Portfolio">
+        <span class="brand-mark">SY</span>
+        <span class="brand-text">
+          <span class="brand-name">Shivam Yadav</span>
+          <span class="brand-role">Data Analyst</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="index.html" class="btn btn-sm btn-primary">Open Portfolio →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="login-main">
+    <div class="container login-grid">
+      <!-- Welcome / Profile Intro -->
+      <section class="login-intro">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Portfolio Portal · Welcome</span>
+        </div>
+
+        <div class="login-profile-row">
+          <div class="avatar-ring">
+            <img src="profile.jpg" alt="Shivam Yadav profile photo" />
+            <span class="avatar-fallback" aria-hidden="true">SY</span>
+          </div>
+          <div>
+            <strong>Shivam Yadav</strong>
+            <div class="mono-label">Data Analyst Intern · CodingClave LLP</div>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          Welcome to <span class="gradient-text">Shivam Yadav's</span> Data Analytics Portal
+        </h1>
+        <p class="hero-subtitle">
+          Pursuing BCA &amp; Data Analyst Intern (6 Months) at <strong>CodingClave LLP</strong>. Sign in to personalize your session or jump straight into the portfolio as a guest.
+        </p>
+
+        <div class="kpi-strip login-stats">
+          <div class="kpi-box">
+            <span class="kpi-label">Role</span>
+            <strong class="kpi-value">Analyst</strong>
+            <span class="kpi-sub">CodingClave LLP</span>
+          </div>
+          <div class="kpi-box">
+            <span class="kpi-label">Tools</span>
+            <strong class="kpi-value">12+</strong>
+            <span class="kpi-sub">Python · SQL · BI</span>
+          </div>
+          <div class="kpi-box">
+            <span class="kpi-label">Education</span>
+            <strong class="kpi-value">BCA</strong>
+            <span class="kpi-sub">Pursuing</span>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a
+            href="Shivam_Yadav_Resume.pdf"
+            download="Shivam_Yadav_Resume.pdf"
+            class="social-chip"
+          >
+            Download Resume (PDF) ↓
+          </a>
+          <a
+            href="https://www.linkedin.com/in/shivam-yadav-3b29ab387/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-chip"
+          >
+            LinkedIn Profile ↗
+          </a>
+          <a
+            href="https://github.com/Shivamyadav0123/Python"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-chip"
+          >
+            GitHub (Python) ↗
+          </a>
+          <a href="mailto:shivamyadav0123457@gmail.com" class="social-chip">
+            shivamyadav0123457@gmail.com
+          </a>
+        </div>
+      </section>
+
+      <!-- Login Card -->
+      <section class="glass-card login-card" aria-label="Sign in form">
+        <div class="card-topbar">
+          <div class="window-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="mono-label">portal_auth.login</span>
+        </div>
+
+        <h2>Sign In to Home</h2>
+        <p class="login-sub">Access Shivam's portfolio dashboard, analytics tools, and case studies.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Email or Name</label>
+            <input
+              id="loginEmail"
+              type="text"
+              placeholder="e.g., recruiter@company.com"
+              autocomplete="username"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-wrap">
+              <input
+                id="loginPassword"
+                type="password"
+                placeholder="Enter password (min 4 chars)"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                type="button"
+                class="toggle-pw-btn"
+                id="togglePasswordBtn"
+                aria-label="Show or hide password"
+              >
+                Show
+              </button>
+            </div>
+          </div>
+
+          <div class="login-options">
+            <label class="checkbox-label">
+              <input type="checkbox" id="rememberMe" checked />
+              <span>Keep me signed in</span>
+            </label>
+            <a href="mailto:shivamyadav0123457@gmail.com?subject=Portfolio%20Access%20Help" class="forgot-link">
+              Need help?
+            </a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Sign In &amp; Enter Portfolio
+          </button>
+
+          <div class="login-divider"><span>or</span></div>
+
+          <a href="index.html" class="btn btn-secondary btn-full">
+            Continue as Guest to Portfolio →
+          </a>
+
+          <p class="form-hint" id="loginStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

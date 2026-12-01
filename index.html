@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam Yadav | Data Analyst Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Shivam Yadav — BCA Student & Data Analyst Intern at CodingClave LLP. Transforming raw data into actionable business insights."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Analytical Grid Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Shivam Yadav Data Analyst Home">
+        <span class="brand-mark">SY</span>
+        <span class="brand-text">
+          <span class="brand-name">Shivam Yadav</span>
+          <span class="brand-role">Data Analyst</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="login.html" class="btn btn-sm btn-secondary" id="navAuthLink">Login</a>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire Me</a>
+
+        <button
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Data Analyst Intern @ CodingClave LLP</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Shivam Yadav</span>
+          </h1>
+          <p class="hero-subtitle">
+            BCA Student &amp; Aspiring Data Analyst turning messy datasets into clear dashboards, reliable SQL insights, and data-driven decisions.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              Pursuing BCA
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              6-Month Internship
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              href="Shivam_Yadav_Resume.pdf"
+              download="Shivam_Yadav_Resume.pdf"
+              class="btn btn-primary"
+            >
+              Download Resume
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a
+              href="https://www.linkedin.com/in/shivam-yadav-3b29ab387/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              aria-label="Shivam Yadav LinkedIn Profile"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/Shivamyadav0123/Python"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              aria-label="Shivam Yadav GitHub Repository"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+              </svg>
+              GitHub
+            </a>
+            <button type="button" class="btn btn-ghost" id="printResumeBtn" title="Print this portfolio page">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Print Page
+            </button>
+          </div>
+        </div>
+
+        <!-- Analytics Profile Dashboard Card -->
+        <aside class="hero-card glass-card reveal" aria-label="Analyst Profile Snapshot">
+          <div class="card-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-label">analyst_profile.json</span>
+          </div>
+
+          <div class="profile-summary">
+            <div class="profile-identity">
+              <div class="avatar-ring">
+                <img src="profile.jpg" alt="Shivam Yadav profile photo" />
+                <span class="avatar-fallback" aria-hidden="true">SY</span>
+              </div>
+              <div>
+                <h2>Shivam Yadav</h2>
+                <p>Data Analyst Intern · CodingClave LLP</p>
+              </div>
+            </div>
+            <button type="button" class="photo-upload-btn" id="photoUploadBtn" title="Upload your profile picture">
+              Add Photo
+            </button>
+            <input type="file" id="photoUploadInput" accept="image/*" hidden />
+          </div>
+
+          <div class="kpi-strip">
+            <div class="kpi-box">
+              <span class="kpi-label">Internship</span>
+              <strong class="kpi-value">6 Mos</strong>
+              <span class="kpi-sub">CodingClave LLP</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Degree</span>
+              <strong class="kpi-value">BCA</strong>
+              <span class="kpi-sub">Pursuing</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Focus</span>
+              <strong class="kpi-value">BI &amp; SQL</strong>
+              <span class="kpi-sub">EDA · Reporting</span>
+            </div>
+          </div>
+
+          <!-- Inline SVG Data Visualization -->
+          <div class="mini-chart-card">
+            <div class="mini-chart-header">
+              <span>Analytics Workflow Focus</span>
+              <span class="badge-teal">Data Pipeline</span>
+            </div>
+            <svg class="trend-svg" viewBox="0 0 360 110" role="img" aria-label="Analytics capability curve across SQL, Python, Excel, and BI">
+              <defs>
+                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.38" />
+                  <stop offset="100%" stop-color="#14b8a6" stop-opacity="0.0" />
+                </linearGradient>
+              </defs>
+              <g class="chart-grid" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="3 3">
+                <line x1="20" y1="20" x2="340" y2="20" />
+                <line x1="20" y1="50" x2="340" y2="50" />
+                <line x1="20" y1="80" x2="340" y2="80" />
+              </g>
+              <path
+                d="M24,78 C75,70 100,40 145,44 C195,48 225,22 275,26 C305,28 325,18 338,16 L338,92 L24,92 Z"
+                fill="url(#areaGrad)"
+              />
+              <path
+                d="M24,78 C75,70 100,40 145,44 C195,48 225,22 275,26 C305,28 325,18 338,16"
+                fill="none"
+                stroke="#14b8a6"
+                stroke-width="2.5"
+                stroke-linecap="round"
+              />
+              <g fill="#14b8a6">
+                <circle cx="24" cy="78" r="3.5" />
+                <circle cx="145" cy="44" r="3.5" />
+                <circle cx="275" cy="26" r="3.5" />
+                <circle cx="338" cy="16" r="4" />
+              </g>
+              <g class="chart-labels" fill="currentColor" font-size="10" font-family="JetBrains Mono, monospace">
+                <text x="18" y="105">Collect</text>
+                <text x="125" y="105">Clean/SQL</text>
+                <text x="255" y="105">Analyze</text>
+                <text x="315" y="105">BI</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="quick-contact-row">
+            <a href="mailto:shivamyadav0123457@gmail.com" class="quick-link">
+              shivamyadav0123457@gmail.com
+            </a>
+            <a href="tel:+916307577079" class="quick-link mono">+91 6307577079</a>
+          </div>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/shivam-yadav-3b29ab387/" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn ↗</a>
+            <a href="https://github.com/Shivamyadav0123/Python" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub (Python) ↗</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Bridging Computer Applications &amp; Data Insights</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Shivam Yadav</strong>, a dedicated Bachelor of Computer Applications (BCA) student with hands-on industry exposure through my <strong>6-month Data Analyst internship at CodingClave LLP</strong>.
+            </p>
+            <p>
+              I enjoy working across the end-to-end analytics lifecycle — from structuring and cleaning raw datasets to uncovering trends with SQL and Python and communicating clear findings through interactive dashboards.
+            </p>
+
+            <div class="pillars-grid">
+              <div class="pillar">
+                <h4>Data Cleaning</h4>
+                <p>Handling missing values, duplicates, and schema inconsistencies for reliable reporting.</p>
+              </div>
+              <div class="pillar">
+                <h4>Exploratory Analysis</h4>
+                <p>Identifying patterns, anomalies, and KPI drivers using Python and statistical summaries.</p>
+              </div>
+              <div class="pillar">
+                <h4>Visual Storytelling</h4>
+                <p>Building concise, stakeholder-ready reports and dashboards in Power BI &amp; Excel.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card edu-card reveal">
+            <span class="card-badge">Education &amp; Certification</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="muted-meta">Babu Sundar Singh Degree College · Expected 2027 · 70%</p>
+            <p class="edu-desc">
+              Building a strong foundation in database management systems, Python programming, statistics, data structures, and business analytics.
+            </p>
+            <ul class="coursework-list">
+              <li><strong>Certification:</strong> Data Analytics Certification – Codingclave Development LLP</li>
+              <li>Database Management Systems (SQL &amp; MySQL)</li>
+              <li>Python, Pandas, NumPy &amp; Data Visualization</li>
+              <li>Descriptive Statistics, Probability &amp; Hypothesis Testing</li>
+              <li>Languages: English, Hindi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Experience</span>
+          <h2 class="section-title">Industry Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <div>
+                <h3>Data Analyst</h3>
+                <p class="company-name">CodingClave LLP (Codingclave Development LLP, Lucknow)</p>
+              </div>
+              <span class="duration-badge">20 June 2026 – Present · 6 Months Intern</span>
+            </div>
+
+            <p class="timeline-summary">
+              Transforming raw datasets into meaningful insights, interactive dashboards, and structured reports to support data-driven business decisions.
+            </p>
+
+            <ul class="impact-list">
+              <li>Collected, cleaned, and transformed datasets to improve data quality and reporting reliability.</li>
+              <li>Used SQL queries to extract, filter, join, and analyze business data.</li>
+              <li>Performed exploratory data analysis (EDA) using Python, Pandas, and NumPy.</li>
+              <li>Developed interactive dashboards and reports using Power BI.</li>
+              <li>Used Microsoft Excel functions, Pivot Tables, and charts to generate business reports.</li>
+              <li>Identified trends, patterns, and insights to support data-driven business decisions.</li>
+            </ul>
+
+            <div class="tag-row">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">SQL &amp; MySQL</span>
+              <span class="tech-tag">Microsoft Excel</span>
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">Pandas &amp; NumPy</span>
+              <span class="tech-tag">EDA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Technical Toolkit</span>
+          <h2 class="section-title">Skills &amp; Analytics Stack</h2>
+          <p class="section-desc">Core tools and analytical competencies I use to query, model, and visualize data.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">SQL</span>
+              <h3>Databases &amp; Querying</h3>
+            </div>
+            <p>Writing structured queries for extraction, transformation, and KPI reporting.</p>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>SQL (Joins, CTEs, Aggregations)</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--level: 88%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Relational Schema &amp; DBMS</span><span>Strong</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--level: 82%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">PY</span>
+              <h3>Programming &amp; EDA</h3>
+            </div>
+            <p>Automating cleanup workflows and exploring distributions and correlations.</p>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Python (Pandas, NumPy)</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--level: 84%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Data Visualization (Matplotlib/Seaborn)</span><span>Proficient</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--level: 78%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">BI</span>
+              <h3>BI &amp; Spreadsheets</h3>
+            </div>
+            <p>Creating executive-ready dashboards, pivot models, and automated trackers.</p>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Excel (PivotTables, XLOOKUP, Formulas)</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--level: 90%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-label"><span>Power BI / Dashboard Design</span><span>Proficient</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--level: 80%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">DA</span>
+              <h3>Analytical Practices</h3>
+            </div>
+            <p>Turning ambiguous business questions into structured, verifiable metrics.</p>
+            <div class="tag-row">
+              <span class="tech-tag">Data Wrangling</span>
+              <span class="tech-tag">KPI Definition</span>
+              <span class="tech-tag">Descriptive Statistics</span>
+              <span class="tech-tag">Cohort &amp; Trend Analysis</span>
+              <span class="tech-tag">Stakeholder Reporting</span>
+              <span class="tech-tag">Data Quality Checks</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Data Analytics Tools Grid -->
+        <div class="glass-card tools-showcase reveal">
+          <div class="tools-header">
+            <div>
+              <h3>Tools in Data Analytics</h3>
+              <p>Software, libraries, and platforms I use across data collection, cleaning, analysis, and visualization.</p>
+            </div>
+            <span class="badge-teal">12 Core Tools</span>
+          </div>
+          <div class="tools-grid">
+            <div class="tool-item">
+              <span class="tool-abbr">PY</span>
+              <div>
+                <strong>Python</strong>
+                <span>Scripting &amp; Automation</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">PD</span>
+              <div>
+                <strong>Pandas</strong>
+                <span>DataFrames &amp; Cleaning</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">NP</span>
+              <div>
+                <strong>NumPy</strong>
+                <span>Numerical Computing</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">SQL</span>
+              <div>
+                <strong>SQL / MySQL</strong>
+                <span>Queries, Joins &amp; CTEs</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">PG</span>
+              <div>
+                <strong>PostgreSQL</strong>
+                <span>Relational Databases</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">XL</span>
+              <div>
+                <strong>Microsoft Excel</strong>
+                <span>PivotTables &amp; Power Query</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">BI</span>
+              <div>
+                <strong>Power BI</strong>
+                <span>DAX &amp; Interactive Reports</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">TB</span>
+              <div>
+                <strong>Tableau</strong>
+                <span>Visual Analytics</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">PLT</span>
+              <div>
+                <strong>Matplotlib &amp; Seaborn</strong>
+                <span>Statistical Charts</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">JNB</span>
+              <div>
+                <strong>Jupyter Notebook</strong>
+                <span>Interactive EDA</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">GS</span>
+              <div>
+                <strong>Google Sheets</strong>
+                <span>Cloud Reporting</span>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-abbr">GIT</span>
+              <div>
+                <strong>Git &amp; GitHub</strong>
+                <span>Version Control</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Portfolio Showcase</span>
+          <h2 class="section-title">Featured Analytics Case Studies</h2>
+          <p class="section-desc">
+            Representative data analytics workflows illustrating my approach to SQL, Python EDA, Excel modeling, and BI dashboards.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by tool">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" type="button" data-filter="sql" role="tab" aria-selected="false">SQL</button>
+          <button class="filter-btn" type="button" data-filter="python" role="tab" aria-selected="false">Python</button>
+          <button class="filter-btn" type="button" data-filter="bi" role="tab" aria-selected="false">Power BI &amp; Excel</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="glass-card project-card reveal" data-category="bi sql">
+            <div class="project-top">
+              <span class="project-type">Business Intelligence</span>
+              <span class="mono-label">Power BI · SQL</span>
+            </div>
+            <h3>Retail Sales &amp; Regional KPI Dashboard</h3>
+            <p>
+              End-to-end sales tracking model combining regional order tables, product margins, and month-over-month growth indicators for fast executive review.
+            </p>
+            <ul class="project-highlights">
+              <li>Structured star-schema data model from transactional exports</li>
+              <li>Interactive drill-downs by category, region, and time period</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">DAX</span>
+              </div>
+              <button
+                type="button"
+                class="btn-link open-project-modal"
+                data-title="Retail Sales &amp; Regional KPI Dashboard"
+                data-tools="Power BI, SQL, Excel"
+                data-problem="Sales stakeholders lacked a unified view of regional revenue trends, top-performing SKUs, and seasonal dips across fragmented spreadsheets."
+                data-approach="Normalized raw order CSVs using SQL queries, built a clean star schema with Date and Product dimension tables, and created interactive KPI cards and trend visuals."
+                data-outcome="Delivers instant drill-down visibility into revenue, order volume, and category contribution with automated refresh readiness."
+              >
+                View Case Study →
+              </button>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="python">
+            <div class="project-top">
+              <span class="project-type">Exploratory Analysis</span>
+              <span class="mono-label">Python · Pandas</span>
+            </div>
+            <h3>Customer Retention &amp; Churn EDA</h3>
+            <p>
+              Exploratory data analysis notebook investigating customer tenure, usage frequency, and service ticket patterns to identify early churn signals.
+            </p>
+            <ul class="project-highlights">
+              <li>Missing-value imputation &amp; outlier profiling with Pandas</li>
+              <li>Segment comparison charts highlighting at-risk cohorts</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">Seaborn</span>
+              </div>
+              <div class="project-action-row">
+                <button
+                  type="button"
+                  class="btn-link open-project-modal"
+                  data-title="Customer Retention &amp; Churn EDA"
+                  data-tools="Python, Pandas, NumPy, Matplotlib, Seaborn"
+                  data-problem="Understanding which behavioral and billing factors correlate most strongly with customer drop-off."
+                  data-approach="Cleaned dataset types, handled null records, engineered tenure buckets, and plotted bivariate churn rates across contract types and support interactions."
+                  data-outcome="Produced a clear diagnostic summary spotlighting high-risk customer segments and actionable retention levers."
+                >
+                  View Case Study →
+                </button>
+                <a
+                  href="https://github.com/Shivamyadav0123/Python"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-link"
+                >
+                  GitHub Repo ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" data-category="sql bi">
+            <div class="project-top">
+              <span class="project-type">Query &amp; Reporting</span>
+              <span class="mono-label">SQL · Excel</span>
+            </div>
+            <h3>E-Commerce Funnel &amp; Cohort SQL Suite</h3>
+            <p>
+              Modular SQL query pack computing conversion rates, repeat purchase cohorts, and average order value across customer acquisition channels.
+            </p>
+            <ul class="project-highlights">
+              <li>Window functions &amp; CTEs for clean cohort retention matrices</li>
+              <li>Exported into dynamic Excel Pivot dashboards</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">CTEs</span>
+                <span class="tech-tag">Excel</span>
+              </div>
+              <button
+                type="button"
+                class="btn-link open-project-modal"
+                data-title="E-Commerce Funnel &amp; Cohort SQL Suite"
+                data-tools="SQL (Window Functions, CTEs), Microsoft Excel"
+                data-problem="Measuring drop-offs between session events, checkout completion, and 30/60/90-day repeat orders."
+                data-approach="Authored readable multi-step CTE queries to compute funnel conversion stages and cohort retention tables, then connected outputs to PivotCharts."
+                data-outcome="Standardizes weekly growth reporting and eliminates manual spreadsheet reconciliation."
+              >
+                View Case Study →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-desc">
+            Open to Data Analyst roles, internships, and analytical projects. Reach out directly via email, phone, or the form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info-card reveal">
+            <h3>Direct Contact Details</h3>
+            <p class="contact-lead">
+              Feel free to contact me for opportunities, collaborations, or project discussions.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Email</span>
+                  <a href="mailto:shivamyadav0123457@gmail.com" class="method-value">shivamyadav0123457@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="shivamyadav0123457@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Mobile Number</span>
+                  <a href="tel:+916307577079" class="method-value mono">+91 6307577079</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="6307577079"
+                  aria-label="Copy mobile number"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/shivam-yadav-3b29ab387/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="method-value"
+                  >
+                    linkedin.com/in/shivam-yadav-3b29ab387
+                  </a>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/shivam-yadav-3b29ab387/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="copy-btn"
+                >
+                  Open
+                </a>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">GitHub</span>
+                  <a
+                    href="https://github.com/Shivamyadav0123/Python"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="method-value"
+                  >
+                    github.com/Shivamyadav0123/Python
+                  </a>
+                </div>
+                <a
+                  href="https://github.com/Shivamyadav0123/Python"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="copy-btn"
+                >
+                  Open
+                </a>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Resume (PDF)</span>
+                  <a
+                    href="Shivam_Yadav_Resume.pdf"
+                    download="Shivam_Yadav_Resume.pdf"
+                    class="method-value"
+                  >
+                    Shivam_Yadav_Resume.pdf
+                  </a>
+                </div>
+                <a
+                  href="Shivam_Yadav_Resume.pdf"
+                  download="Shivam_Yadav_Resume.pdf"
+                  class="copy-btn"
+                >
+                  Download
+                </a>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Current Role</span>
+                  <span class="method-value">Data Analyst · CodingClave LLP (6 Months Intern)</span>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Education</span>
+                  <span class="method-value">BCA · Babu Sundar Singh Degree College (2027)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="e.g., Recruiter / Hiring Manager" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Hi Shivam, we'd love to discuss a Data Analyst opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email to Shivam
+            </button>
+            <p class="form-hint" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> <strong>Shivam Yadav</strong> · Data Analyst</p>
+      <div class="footer-links">
+        <a href="Shivam_Yadav_Resume.pdf" download="Shivam_Yadav_Resume.pdf">Resume</a>
+        <a href="https://www.linkedin.com/in/shivam-yadav-3b29ab387/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Shivamyadav0123/Python" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="login.html">Login</a>
+        <a href="mailto:shivamyadav0123457@gmail.com">Email</a>
+        <a href="tel:+916307577079">Call</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close case study">✕</button>
+      <span class="section-tag">Case Study Summary</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p class="mono-label" id="modalTools"></p>
+
+      <div class="modal-section">
+        <h4>Business Problem</h4>
+        <p id="modalProblem"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Analytical Approach</h4>
+        <p id="modalApproach"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Key Outcome</h4>
+        <p id="modalOutcome"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
